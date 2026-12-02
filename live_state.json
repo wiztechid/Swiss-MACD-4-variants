@@ -2,7 +2,7 @@
   "version": 1,
   "startForwardDate": "2026-09-09",
   "initialCapital": 10000000,
-  "updatedAtWITA": "2026-12-01 05:47 WITA",
+  "updatedAtWITA": "2026-12-02 14:20 WITA",
   "portfolios": {
     "AADI": {
       "D_TREND_MA20_GT_MA50": {
@@ -3359,34 +3359,61 @@
         "trades": []
       },
       "A_BASELINE_MA50": {
-        "cash": 10000000.0,
-        "qty": 0.0,
-        "costBasis": 0.0,
-        "entryDate": null,
-        "entryPrice": null,
-        "pendingBuySignalDate": "2026-11-30",
+        "cash": 0.0,
+        "qty": 2306.0098074597113,
+        "costBasis": 10000000.0,
+        "entryDate": "2026-12-02",
+        "entryPrice": 4330.0,
+        "pendingBuySignalDate": null,
         "pendingExitSignalDate": null,
-        "trades": []
+        "trades": [
+          {
+            "status": "OPEN",
+            "signalEntryDate": "2026-11-30",
+            "entryDate": "2026-12-02",
+            "entryPrice": 4330.0,
+            "qty": 2306.0098074597113,
+            "costBasis": 10000000.0
+          }
+        ]
       },
       "C_EARLY_BUY_MA20_EXIT_MA50": {
-        "cash": 10000000.0,
-        "qty": 0.0,
-        "costBasis": 0.0,
-        "entryDate": null,
-        "entryPrice": null,
-        "pendingBuySignalDate": "2026-11-30",
+        "cash": 0.0,
+        "qty": 2306.0098074597113,
+        "costBasis": 10000000.0,
+        "entryDate": "2026-12-02",
+        "entryPrice": 4330.0,
+        "pendingBuySignalDate": null,
         "pendingExitSignalDate": null,
-        "trades": []
+        "trades": [
+          {
+            "status": "OPEN",
+            "signalEntryDate": "2026-11-30",
+            "entryDate": "2026-12-02",
+            "entryPrice": 4330.0,
+            "qty": 2306.0098074597113,
+            "costBasis": 10000000.0
+          }
+        ]
       },
       "B_MA20_FULL": {
-        "cash": 10000000.0,
-        "qty": 0.0,
-        "costBasis": 0.0,
-        "entryDate": null,
-        "entryPrice": null,
-        "pendingBuySignalDate": "2026-11-30",
+        "cash": 0.0,
+        "qty": 2306.0098074597113,
+        "costBasis": 10000000.0,
+        "entryDate": "2026-12-02",
+        "entryPrice": 4330.0,
+        "pendingBuySignalDate": null,
         "pendingExitSignalDate": null,
-        "trades": []
+        "trades": [
+          {
+            "status": "OPEN",
+            "signalEntryDate": "2026-11-30",
+            "entryDate": "2026-12-02",
+            "entryPrice": 4330.0,
+            "qty": 2306.0098074597113,
+            "costBasis": 10000000.0
+          }
+        ]
       }
     },
     "CPIN": {
@@ -3737,34 +3764,61 @@
         "trades": []
       },
       "A_BASELINE_MA50": {
-        "cash": 10000000.0,
-        "qty": 0.0,
-        "costBasis": 0.0,
-        "entryDate": null,
-        "entryPrice": null,
-        "pendingBuySignalDate": "2026-11-30",
+        "cash": 0.0,
+        "qty": 94198.32515377876,
+        "costBasis": 10000000.0,
+        "entryDate": "2026-12-02",
+        "entryPrice": 106.0,
+        "pendingBuySignalDate": null,
         "pendingExitSignalDate": null,
-        "trades": []
+        "trades": [
+          {
+            "status": "OPEN",
+            "signalEntryDate": "2026-11-30",
+            "entryDate": "2026-12-02",
+            "entryPrice": 106.0,
+            "qty": 94198.32515377876,
+            "costBasis": 10000000.0
+          }
+        ]
       },
       "C_EARLY_BUY_MA20_EXIT_MA50": {
-        "cash": 10000000.0,
-        "qty": 0.0,
-        "costBasis": 0.0,
-        "entryDate": null,
-        "entryPrice": null,
-        "pendingBuySignalDate": "2026-11-30",
+        "cash": 0.0,
+        "qty": 94198.32515377876,
+        "costBasis": 10000000.0,
+        "entryDate": "2026-12-02",
+        "entryPrice": 106.0,
+        "pendingBuySignalDate": null,
         "pendingExitSignalDate": null,
-        "trades": []
+        "trades": [
+          {
+            "status": "OPEN",
+            "signalEntryDate": "2026-11-30",
+            "entryDate": "2026-12-02",
+            "entryPrice": 106.0,
+            "qty": 94198.32515377876,
+            "costBasis": 10000000.0
+          }
+        ]
       },
       "B_MA20_FULL": {
-        "cash": 10000000.0,
-        "qty": 0.0,
-        "costBasis": 0.0,
-        "entryDate": null,
-        "entryPrice": null,
-        "pendingBuySignalDate": "2026-11-30",
+        "cash": 0.0,
+        "qty": 94198.32515377876,
+        "costBasis": 10000000.0,
+        "entryDate": "2026-12-02",
+        "entryPrice": 106.0,
+        "pendingBuySignalDate": null,
         "pendingExitSignalDate": null,
-        "trades": []
+        "trades": [
+          {
+            "status": "OPEN",
+            "signalEntryDate": "2026-11-30",
+            "entryDate": "2026-12-02",
+            "entryPrice": 106.0,
+            "qty": 94198.32515377876,
+            "costBasis": 10000000.0
+          }
+        ]
       }
     },
     "DKFT": {
