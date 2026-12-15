@@ -2,7 +2,7 @@
   "version": 1,
   "startForwardDate": "2026-09-09",
   "initialCapital": 10000000,
-  "updatedAtWITA": "2026-12-12 09:59 WITA",
+  "updatedAtWITA": "2026-12-15 13:53 WITA",
   "portfolios": {
     "AADI": {
       "D_TREND_MA20_GT_MA50": {
@@ -3951,21 +3951,26 @@
         ]
       },
       "B_MA20_FULL": {
-        "cash": 0.0,
-        "qty": 13313.363288400731,
-        "costBasis": 10000000.0,
-        "entryDate": "2026-12-09",
-        "entryPrice": 750.0,
+        "cash": 9637710.101514395,
+        "qty": 0.0,
+        "costBasis": 0.0,
+        "entryDate": null,
+        "entryPrice": null,
         "pendingBuySignalDate": null,
-        "pendingExitSignalDate": "2026-12-11",
+        "pendingExitSignalDate": null,
         "trades": [
           {
-            "status": "OPEN",
+            "status": "CLOSED",
             "signalEntryDate": "2026-12-07",
             "entryDate": "2026-12-09",
             "entryPrice": 750.0,
+            "exitSignalDate": "2026-12-11",
+            "exitDate": "2026-12-15",
+            "exitPrice": 725.0,
             "qty": 13313.363288400731,
-            "costBasis": 10000000.0
+            "netReturnPct": -3.622898984856049,
+            "pnlIDR": -362289.8984856047,
+            "equityAfter": 9637710.101514395
           }
         ]
       }
