@@ -2,7 +2,7 @@
   "version": 1,
   "startForwardDate": "2026-09-09",
   "initialCapital": 10000000,
-  "updatedAtWITA": "2026-12-16 11:59 WITA",
+  "updatedAtWITA": "2026-12-17 03:13 WITA",
   "portfolios": {
     "AADI": {
       "D_TREND_MA20_GT_MA50": {
@@ -5549,7 +5549,7 @@
         "costBasis": 0.0,
         "entryDate": null,
         "entryPrice": null,
-        "pendingBuySignalDate": null,
+        "pendingBuySignalDate": "2026-12-15",
         "pendingExitSignalDate": null,
         "trades": []
       },
@@ -5559,7 +5559,7 @@
         "costBasis": 0.0,
         "entryDate": null,
         "entryPrice": null,
-        "pendingBuySignalDate": null,
+        "pendingBuySignalDate": "2026-12-15",
         "pendingExitSignalDate": null,
         "trades": []
       },
@@ -5569,7 +5569,7 @@
         "costBasis": 0.0,
         "entryDate": null,
         "entryPrice": null,
-        "pendingBuySignalDate": null,
+        "pendingBuySignalDate": "2026-12-15",
         "pendingExitSignalDate": null,
         "trades": []
       },
@@ -5579,7 +5579,7 @@
         "costBasis": 0.0,
         "entryDate": null,
         "entryPrice": null,
-        "pendingBuySignalDate": null,
+        "pendingBuySignalDate": "2026-12-15",
         "pendingExitSignalDate": null,
         "trades": []
       }
@@ -13600,7 +13600,7 @@
         "entryDate": "2026-09-15",
         "entryPrice": 1745.0,
         "pendingBuySignalDate": null,
-        "pendingExitSignalDate": null,
+        "pendingExitSignalDate": "2026-12-15",
         "trades": [
           {
             "status": "OPEN",
@@ -13619,7 +13619,7 @@
         "entryDate": "2026-09-15",
         "entryPrice": 1745.0,
         "pendingBuySignalDate": null,
-        "pendingExitSignalDate": null,
+        "pendingExitSignalDate": "2026-12-15",
         "trades": [
           {
             "status": "OPEN",
@@ -13638,7 +13638,7 @@
         "entryDate": "2026-09-15",
         "entryPrice": 1745.0,
         "pendingBuySignalDate": null,
-        "pendingExitSignalDate": null,
+        "pendingExitSignalDate": "2026-12-15",
         "trades": [
           {
             "status": "OPEN",
@@ -13657,7 +13657,7 @@
         "entryDate": "2026-09-15",
         "entryPrice": 1745.0,
         "pendingBuySignalDate": null,
-        "pendingExitSignalDate": null,
+        "pendingExitSignalDate": "2026-12-15",
         "trades": [
           {
             "status": "OPEN",
