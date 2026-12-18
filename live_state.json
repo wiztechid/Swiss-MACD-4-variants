@@ -2,7 +2,7 @@
   "version": 1,
   "startForwardDate": "2026-09-09",
   "initialCapital": 10000000,
-  "updatedAtWITA": "2026-12-17 23:29 WITA",
+  "updatedAtWITA": "2026-12-18 23:30 WITA",
   "portfolios": {
     "AADI": {
       "D_TREND_MA20_GT_MA50": {
@@ -3412,21 +3412,26 @@
         ]
       },
       "B_MA20_FULL": {
-        "cash": 0.0,
-        "qty": 2306.0098074597113,
-        "costBasis": 10000000.0,
-        "entryDate": "2026-12-02",
-        "entryPrice": 4330.0,
+        "cash": 9854917.392963672,
+        "qty": 0.0,
+        "costBasis": 0.0,
+        "entryDate": null,
+        "entryPrice": null,
         "pendingBuySignalDate": null,
-        "pendingExitSignalDate": "2026-12-17",
+        "pendingExitSignalDate": null,
         "trades": [
           {
-            "status": "OPEN",
+            "status": "CLOSED",
             "signalEntryDate": "2026-11-30",
             "entryDate": "2026-12-02",
             "entryPrice": 4330.0,
+            "exitSignalDate": "2026-12-17",
+            "exitDate": "2026-12-18",
+            "exitPrice": 4280.0,
             "qty": 2306.0098074597113,
-            "costBasis": 10000000.0
+            "netReturnPct": -1.4508260703632758,
+            "pnlIDR": -145082.60703632794,
+            "equityAfter": 9854917.392963672
           }
         ]
       }
@@ -10194,59 +10199,74 @@
     },
     "POWR": {
       "D_TREND_MA20_GT_MA50": {
-        "cash": 0.0,
-        "qty": 9935.345737612486,
-        "costBasis": 10000000.0,
-        "entryDate": "2026-09-10",
-        "entryPrice": 1005.0,
+        "cash": 8531580.738345219,
+        "qty": 0.0,
+        "costBasis": 0.0,
+        "entryDate": null,
+        "entryPrice": null,
         "pendingBuySignalDate": null,
-        "pendingExitSignalDate": "2026-12-17",
+        "pendingExitSignalDate": null,
         "trades": [
           {
-            "status": "OPEN",
+            "status": "CLOSED",
             "signalEntryDate": "2026-09-09",
             "entryDate": "2026-09-10",
             "entryPrice": 1005.0,
+            "exitSignalDate": "2026-12-17",
+            "exitDate": "2026-12-18",
+            "exitPrice": 860.0,
             "qty": 9935.345737612486,
-            "costBasis": 10000000.0
+            "netReturnPct": -14.684192616547808,
+            "pnlIDR": -1468419.2616547812,
+            "equityAfter": 8531580.738345219
           }
         ]
       },
       "A_BASELINE_MA50": {
-        "cash": 0.0,
-        "qty": 9935.345737612486,
-        "costBasis": 10000000.0,
-        "entryDate": "2026-09-10",
-        "entryPrice": 1005.0,
+        "cash": 8531580.738345219,
+        "qty": 0.0,
+        "costBasis": 0.0,
+        "entryDate": null,
+        "entryPrice": null,
         "pendingBuySignalDate": null,
-        "pendingExitSignalDate": "2026-12-17",
+        "pendingExitSignalDate": null,
         "trades": [
           {
-            "status": "OPEN",
+            "status": "CLOSED",
             "signalEntryDate": "2026-09-09",
             "entryDate": "2026-09-10",
             "entryPrice": 1005.0,
+            "exitSignalDate": "2026-12-17",
+            "exitDate": "2026-12-18",
+            "exitPrice": 860.0,
             "qty": 9935.345737612486,
-            "costBasis": 10000000.0
+            "netReturnPct": -14.684192616547808,
+            "pnlIDR": -1468419.2616547812,
+            "equityAfter": 8531580.738345219
           }
         ]
       },
       "C_EARLY_BUY_MA20_EXIT_MA50": {
-        "cash": 0.0,
-        "qty": 9935.345737612486,
-        "costBasis": 10000000.0,
-        "entryDate": "2026-09-10",
-        "entryPrice": 1005.0,
+        "cash": 8531580.738345219,
+        "qty": 0.0,
+        "costBasis": 0.0,
+        "entryDate": null,
+        "entryPrice": null,
         "pendingBuySignalDate": null,
-        "pendingExitSignalDate": "2026-12-17",
+        "pendingExitSignalDate": null,
         "trades": [
           {
-            "status": "OPEN",
+            "status": "CLOSED",
             "signalEntryDate": "2026-09-09",
             "entryDate": "2026-09-10",
             "entryPrice": 1005.0,
+            "exitSignalDate": "2026-12-17",
+            "exitDate": "2026-12-18",
+            "exitPrice": 860.0,
             "qty": 9935.345737612486,
-            "costBasis": 10000000.0
+            "netReturnPct": -14.684192616547808,
+            "pnlIDR": -1468419.2616547812,
+            "equityAfter": 8531580.738345219
           }
         ]
       },
@@ -12424,7 +12444,7 @@
         "costBasis": 0.0,
         "entryDate": null,
         "entryPrice": null,
-        "pendingBuySignalDate": null,
+        "pendingBuySignalDate": "2026-12-18",
         "pendingExitSignalDate": null,
         "trades": []
       },
@@ -12434,7 +12454,7 @@
         "costBasis": 0.0,
         "entryDate": null,
         "entryPrice": null,
-        "pendingBuySignalDate": null,
+        "pendingBuySignalDate": "2026-12-18",
         "pendingExitSignalDate": null,
         "trades": []
       },
@@ -12444,7 +12464,7 @@
         "costBasis": 0.0,
         "entryDate": null,
         "entryPrice": null,
-        "pendingBuySignalDate": null,
+        "pendingBuySignalDate": "2026-12-18",
         "pendingExitSignalDate": null,
         "trades": []
       },
@@ -12454,7 +12474,7 @@
         "costBasis": 0.0,
         "entryDate": null,
         "entryPrice": null,
-        "pendingBuySignalDate": null,
+        "pendingBuySignalDate": "2026-12-18",
         "pendingExitSignalDate": null,
         "trades": []
       }
