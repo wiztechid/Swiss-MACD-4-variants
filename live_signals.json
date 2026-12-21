@@ -1,72 +1,10 @@
 {
-  "updatedAtWITA": "2026-12-18 23:30 WITA",
+  "updatedAtWITA": "2026-12-22 02:24 WITA",
   "marketDate": "2026-12-18",
   "status": "UPDATED",
-  "newBuy": [
-    {
-      "ticker": "SRTG",
-      "variant": "D_TREND_MA20_GT_MA50",
-      "signalDate": "2026-12-18",
-      "close": 1770.0,
-      "macd": 12.447184917523828,
-      "rsi14": 59.62162419894966
-    },
-    {
-      "ticker": "SRTG",
-      "variant": "A_BASELINE_MA50",
-      "signalDate": "2026-12-18",
-      "close": 1770.0,
-      "macd": 12.447184917523828,
-      "rsi14": 59.62162419894966
-    },
-    {
-      "ticker": "SRTG",
-      "variant": "C_EARLY_BUY_MA20_EXIT_MA50",
-      "signalDate": "2026-12-18",
-      "close": 1770.0,
-      "macd": 12.447184917523828,
-      "rsi14": 59.62162419894966
-    },
-    {
-      "ticker": "SRTG",
-      "variant": "B_MA20_FULL",
-      "signalDate": "2026-12-18",
-      "close": 1770.0,
-      "macd": 12.447184917523828,
-      "rsi14": 59.62162419894966
-    }
-  ],
+  "newBuy": [],
   "newExit": [],
-  "pendingExecutions": [
-    {
-      "ticker": "CMRY",
-      "variant": "B_MA20_FULL",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-18",
-      "price": 4280.0
-    },
-    {
-      "ticker": "POWR",
-      "variant": "D_TREND_MA20_GT_MA50",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-18",
-      "price": 860.0
-    },
-    {
-      "ticker": "POWR",
-      "variant": "A_BASELINE_MA50",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-18",
-      "price": 860.0
-    },
-    {
-      "ticker": "POWR",
-      "variant": "C_EARLY_BUY_MA20_EXIT_MA50",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-18",
-      "price": 860.0
-    }
-  ],
+  "pendingExecutions": [],
   "positions": [
     {
       "ticker": "AALI",
@@ -3288,14 +3226,14 @@
       "volMA20": 14505600.0
     },
     "PTPP": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "open": 161.0,
       "close": 161.0,
       "ma20": 161.0,
       "ma50": 161.0,
-      "macd": -0.15430283329166627,
-      "macdSignal": -0.19285875573884262,
-      "rsi14": 19.62670216771089,
+      "macd": -0.14027770164119602,
+      "macdSignal": -0.1753317377062938,
+      "rsi14": 19.626702167710874,
       "volume": 0.0,
       "volMA20": 0.0
     },
