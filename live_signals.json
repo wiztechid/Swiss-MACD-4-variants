@@ -1,132 +1,10 @@
 {
-  "updatedAtWITA": "2026-12-24 00:07 WITA",
+  "updatedAtWITA": "2026-12-25 00:00 WITA",
   "marketDate": "2026-12-23",
   "status": "UPDATED",
-  "newBuy": [
-    {
-      "ticker": "SMSM",
-      "variant": "D_TREND_MA20_GT_MA50",
-      "signalDate": "2026-12-23",
-      "close": 1695.0,
-      "macd": 7.890929777871179,
-      "rsi14": 59.18899478386956
-    },
-    {
-      "ticker": "SMSM",
-      "variant": "A_BASELINE_MA50",
-      "signalDate": "2026-12-23",
-      "close": 1695.0,
-      "macd": 7.890929777871179,
-      "rsi14": 59.18899478386956
-    },
-    {
-      "ticker": "SMSM",
-      "variant": "C_EARLY_BUY_MA20_EXIT_MA50",
-      "signalDate": "2026-12-23",
-      "close": 1695.0,
-      "macd": 7.890929777871179,
-      "rsi14": 59.18899478386956
-    },
-    {
-      "ticker": "SMSM",
-      "variant": "B_MA20_FULL",
-      "signalDate": "2026-12-23",
-      "close": 1695.0,
-      "macd": 7.890929777871179,
-      "rsi14": 59.18899478386956
-    }
-  ],
-  "newExit": [
-    {
-      "ticker": "ISSP",
-      "variant": "A_BASELINE_MA50",
-      "signalDate": "2026-12-23",
-      "close": 380.0,
-      "entryDate": "2026-10-26",
-      "entryPrice": 456.0
-    },
-    {
-      "ticker": "ISSP",
-      "variant": "C_EARLY_BUY_MA20_EXIT_MA50",
-      "signalDate": "2026-12-23",
-      "close": 380.0,
-      "entryDate": "2026-10-26",
-      "entryPrice": 456.0
-    },
-    {
-      "ticker": "ISSP",
-      "variant": "B_MA20_FULL",
-      "signalDate": "2026-12-23",
-      "close": 380.0,
-      "entryDate": "2026-10-26",
-      "entryPrice": 456.0
-    }
-  ],
-  "pendingExecutions": [
-    {
-      "ticker": "ASGR",
-      "variant": "D_TREND_MA20_GT_MA50",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-23",
-      "price": 2220.0
-    },
-    {
-      "ticker": "ASGR",
-      "variant": "A_BASELINE_MA50",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-23",
-      "price": 2220.0
-    },
-    {
-      "ticker": "ASGR",
-      "variant": "C_EARLY_BUY_MA20_EXIT_MA50",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-23",
-      "price": 2220.0
-    },
-    {
-      "ticker": "ASGR",
-      "variant": "B_MA20_FULL",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-23",
-      "price": 2220.0
-    },
-    {
-      "ticker": "MBAP",
-      "variant": "B_MA20_FULL",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-23",
-      "price": 1800.0
-    },
-    {
-      "ticker": "TRST",
-      "variant": "D_TREND_MA20_GT_MA50",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-23",
-      "price": 482.0
-    },
-    {
-      "ticker": "TRST",
-      "variant": "A_BASELINE_MA50",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-23",
-      "price": 482.0
-    },
-    {
-      "ticker": "TRST",
-      "variant": "C_EARLY_BUY_MA20_EXIT_MA50",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-23",
-      "price": 482.0
-    },
-    {
-      "ticker": "TRST",
-      "variant": "B_MA20_FULL",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-23",
-      "price": 482.0
-    }
-  ],
+  "newBuy": [],
+  "newExit": [],
+  "pendingExecutions": [],
   "positions": [
     {
       "ticker": "AALI",
@@ -3293,13 +3171,13 @@
       "volMA20": 12836690.0
     },
     "PTPP": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "open": 161.0,
       "close": 161.0,
       "ma20": 161.0,
       "ma50": 161.0,
-      "macd": -0.11593513187617077,
-      "macdSignal": -0.1449096049228285,
+      "macd": -0.10539670301523074,
+      "macdSignal": -0.13173863762029592,
       "rsi14": 19.62670216771089,
       "volume": 0.0,
       "volMA20": 0.0
