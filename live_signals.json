@@ -1,158 +1,10 @@
 {
-  "updatedAtWITA": "2026-12-30 00:52 WITA",
+  "updatedAtWITA": "2026-12-31 02:58 WITA",
   "marketDate": "2026-12-29",
   "status": "UPDATED",
-  "newBuy": [
-    {
-      "ticker": "BTPS",
-      "variant": "A_BASELINE_MA50",
-      "signalDate": "2026-12-29",
-      "close": 1095.0,
-      "macd": 1.1906161181666448,
-      "rsi14": 53.93576359722684
-    }
-  ],
-  "newExit": [
-    {
-      "ticker": "ARII",
-      "variant": "D_TREND_MA20_GT_MA50",
-      "signalDate": "2026-12-29",
-      "close": 555.0,
-      "entryDate": "2026-09-23",
-      "entryPrice": 324.0
-    },
-    {
-      "ticker": "ARII",
-      "variant": "A_BASELINE_MA50",
-      "signalDate": "2026-12-29",
-      "close": 555.0,
-      "entryDate": "2026-09-23",
-      "entryPrice": 324.0
-    },
-    {
-      "ticker": "ARII",
-      "variant": "C_EARLY_BUY_MA20_EXIT_MA50",
-      "signalDate": "2026-12-29",
-      "close": 555.0,
-      "entryDate": "2026-09-23",
-      "entryPrice": 324.0
-    },
-    {
-      "ticker": "ARII",
-      "variant": "B_MA20_FULL",
-      "signalDate": "2026-12-29",
-      "close": 555.0,
-      "entryDate": "2026-09-23",
-      "entryPrice": 324.0
-    },
-    {
-      "ticker": "DILD",
-      "variant": "A_BASELINE_MA50",
-      "signalDate": "2026-12-29",
-      "close": 102.0,
-      "entryDate": "2026-12-02",
-      "entryPrice": 106.0
-    },
-    {
-      "ticker": "DILD",
-      "variant": "C_EARLY_BUY_MA20_EXIT_MA50",
-      "signalDate": "2026-12-29",
-      "close": 102.0,
-      "entryDate": "2026-12-02",
-      "entryPrice": 106.0
-    },
-    {
-      "ticker": "DILD",
-      "variant": "B_MA20_FULL",
-      "signalDate": "2026-12-29",
-      "close": 102.0,
-      "entryDate": "2026-12-02",
-      "entryPrice": 106.0
-    },
-    {
-      "ticker": "SRTG",
-      "variant": "D_TREND_MA20_GT_MA50",
-      "signalDate": "2026-12-29",
-      "close": 1670.0,
-      "entryDate": "2026-12-22",
-      "entryPrice": 1790.0
-    },
-    {
-      "ticker": "SRTG",
-      "variant": "A_BASELINE_MA50",
-      "signalDate": "2026-12-29",
-      "close": 1670.0,
-      "entryDate": "2026-12-22",
-      "entryPrice": 1790.0
-    },
-    {
-      "ticker": "SRTG",
-      "variant": "C_EARLY_BUY_MA20_EXIT_MA50",
-      "signalDate": "2026-12-29",
-      "close": 1670.0,
-      "entryDate": "2026-12-22",
-      "entryPrice": 1790.0
-    },
-    {
-      "ticker": "SRTG",
-      "variant": "B_MA20_FULL",
-      "signalDate": "2026-12-29",
-      "close": 1670.0,
-      "entryDate": "2026-12-22",
-      "entryPrice": 1790.0
-    }
-  ],
-  "pendingExecutions": [
-    {
-      "ticker": "ISSP",
-      "variant": "A_BASELINE_MA50",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-29",
-      "price": 380.0
-    },
-    {
-      "ticker": "ISSP",
-      "variant": "C_EARLY_BUY_MA20_EXIT_MA50",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-29",
-      "price": 380.0
-    },
-    {
-      "ticker": "ISSP",
-      "variant": "B_MA20_FULL",
-      "type": "EXIT_EXECUTED",
-      "date": "2026-12-29",
-      "price": 380.0
-    },
-    {
-      "ticker": "SMSM",
-      "variant": "D_TREND_MA20_GT_MA50",
-      "type": "BUY_EXECUTED",
-      "date": "2026-12-29",
-      "price": 1710.0
-    },
-    {
-      "ticker": "SMSM",
-      "variant": "A_BASELINE_MA50",
-      "type": "BUY_EXECUTED",
-      "date": "2026-12-29",
-      "price": 1710.0
-    },
-    {
-      "ticker": "SMSM",
-      "variant": "C_EARLY_BUY_MA20_EXIT_MA50",
-      "type": "BUY_EXECUTED",
-      "date": "2026-12-29",
-      "price": 1710.0
-    },
-    {
-      "ticker": "SMSM",
-      "variant": "B_MA20_FULL",
-      "type": "BUY_EXECUTED",
-      "date": "2026-12-29",
-      "price": 1710.0
-    }
-  ],
+  "newBuy": [],
+  "newExit": [],
+  "pendingExecutions": [],
   "positions": [
     {
       "ticker": "AALI",
@@ -2946,16 +2798,16 @@
       "volMA20": 9004185.0
     },
     "MMIX": {
-      "date": "2026-12-28",
-      "open": 177.0,
+      "date": "2026-12-29",
+      "open": 165.0,
       "close": 165.0,
-      "ma20": 221.4,
-      "ma50": 422.4,
-      "macd": -52.19304735552345,
-      "macdSignal": -55.084259335618235,
+      "ma20": 215.35,
+      "ma50": 409.1,
+      "macd": -51.233530155160395,
+      "macdSignal": -53.80068294213229,
       "rsi14": 23.29216052322205,
-      "volume": 29854200.0,
-      "volMA20": 25862275.0
+      "volume": 0.0,
+      "volMA20": 25579040.0
     },
     "MMLP": {
       "date": "2026-12-29",
@@ -3330,13 +3182,13 @@
       "volMA20": 13863825.0
     },
     "PTPP": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "open": 161.0,
       "close": 161.0,
       "ma20": 161.0,
       "ma50": 161.0,
-      "macd": -0.09581575319495528,
-      "macdSignal": -0.1197640594238136,
+      "macd": -0.08710591289985814,
+      "macdSignal": -0.10887801058249512,
       "rsi14": 19.628722269354114,
       "volume": 0.0,
       "volMA20": 0.0
@@ -3590,8 +3442,8 @@
       "macd": -10.183387099149627,
       "macdSignal": -10.24942348354843,
       "rsi14": 35.02802018566895,
-      "volume": 1066600.0,
-      "volMA20": 85655.0
+      "volume": 1069500.0,
+      "volMA20": 85800.0
     },
     "SMDR": {
       "date": "2026-12-29",
